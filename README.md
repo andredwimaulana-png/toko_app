@@ -1,4 +1,5 @@
-📖 DOKUMENTASI SISTEM INFORMASI PENJUALAN TOKO (db_tokoku)
+>>>>>>> origin/main
+ 📖 DOKUMENTASI SISTEM INFORMASI PENJUALAN TOKO (db_tokoku)
 Selamat datang di repositori proyek Sistem Informasi Penjualan Toko. Proyek ini merupakan hasil integrasi dari praktikum Basis Data Lanjutan (Jobsheet 1 s.d. 5) yang mencakup pembuatan struktur database, implementasi View, Advanced Query (JOIN & Subquery), Stored Procedure, Stored Function, Trigger, hingga implementasi antarmuka (Frontend) berbasis web menggunakan PHP dan Bootstrap.
 
 Dokumen ini dibuat sebagai panduan komprehensif untuk memahami seluruh fitur, arsitektur, dan alur kerja sistem.
